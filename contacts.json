@@ -1,0 +1,120 @@
+[
+  {
+    "_id": { "$oid": "660000000000000000001001" },
+    "fullName": "Nguyễn Văn A",
+    "phone": "0901234567",
+    "email": "vana@gmail.com",
+    "address": "Hà Nội",
+    "company": "FPT",
+    "groupId": { "$oid": "660000000000000000000101" },
+    "userId": { "$oid": "660000000000000000000001" },
+    "isFavorite": true,
+    "interactions": [
+      { "type": "call", "date": { "$date": "2024-02-01T10:00:00Z" } }
+    ],
+    "createdAt": { "$date": "2024-02-01T00:00:00Z" },
+    "updatedAt": { "$date": "2024-02-02T00:00:00Z" }
+  },
+  {
+    "_id": { "$oid": "660000000000000000001002" },
+    "fullName": "Trần Thị B",
+    "phone": "0901234568",
+    "email": "thib@gmail.com",
+    "address": "Hà Nội",
+    "company": "Viettel",
+    "groupId": { "$oid": "660000000000000000000102" },
+    "userId": { "$oid": "660000000000000000000001" },
+    "isFavorite": false,
+    "interactions": [],
+    "createdAt": { "$date": "2024-02-02T00:00:00Z" },
+    "updatedAt": { "$date": "2024-02-03T00:00:00Z" }
+  },
+  {
+    "_id": { "$oid": "660000000000000000001003" },
+    "fullName": "Lê Văn C",
+    "phone": "0901234567",
+    "email": "vanc@gmail.com",
+    "address": "Đà Nẵng",
+    "company": "FPT",
+    "groupId": { "$oid": "660000000000000000000102" },
+    "userId": { "$oid": "660000000000000000000001" },
+    "isFavorite": true,
+    "interactions": [],
+    "createdAt": { "$date": "2024-02-03T00:00:00Z" },
+    "updatedAt": { "$date": "2024-02-04T00:00:00Z" }
+  },
+  {
+    "_id": { "$oid": "660000000000000000001004" },
+    "fullName": "Phạm Thị D",
+    "phone": "0901234569",
+    "email": "thid@gmail.com",
+    "address": "TP.HCM",
+    "company": "FPT",
+    "groupId": { "$oid": "660000000000000000000101" },
+    "userId": { "$oid": "660000000000000000000001" },
+    "isFavorite": false,
+    "interactions": [
+      { "type": "message", "date": { "$date": "2024-02-04T00:00:00Z" } }
+    ],
+    "createdAt": { "$date": "2024-02-04T00:00:00Z" },
+    "updatedAt": { "$date": "2024-02-05T00:00:00Z" }
+  },
+  {
+    "_id": { "$oid": "660000000000000000001005" },
+    "fullName": "Hoàng Văn E",
+    "phone": "0901234570",
+    "email": "vane@gmail.com",
+    "address": "Hà Nội",
+    "company": "FPT",
+    "groupId": { "$oid": "660000000000000000000103" },
+    "userId": { "$oid": "660000000000000000000002" },
+    "isFavorite": true,
+    "interactions": [],
+    "createdAt": { "$date": "2024-02-05T00:00:00Z" },
+    "updatedAt": { "$date": "2024-02-06T00:00:00Z" }
+  },
+  {
+    "_id": { "$oid": "660000000000000000001006" },
+    "fullName": "Nguyễn Văn F",
+    "phone": "0901234571",
+    "email": "vanf@gmail.com",
+    "address": "Hà Nội",
+    "company": "FPT",
+    "groupId": { "$oid": "660000000000000000000104" },
+    "userId": { "$oid": "660000000000000000000001" },
+    "isFavorite": false,
+    "interactions": [],
+    "createdAt": { "$date": "2024-03-01T00:00:00Z" },
+    "updatedAt": { "$date": "2024-03-02T00:00:00Z" }
+  },
+  {
+    "_id": { "$oid": "660000000000000000001007" },
+    "fullName": "Trần Văn G",
+    "phone": "0901234572",
+    "email": "vang@gmail.com",
+    "address": "Đà Nẵng",
+    "company": "VNG",
+    "groupId": { "$oid": "660000000000000000000105" },
+    "userId": { "$oid": "660000000000000000000003" },
+    "isFavorite": false,
+    "interactions": [
+      { "type": "call", "date": { "$date": "2024-03-02T00:00:00Z" } }
+    ],
+    "createdAt": { "$date": "2024-03-02T00:00:00Z" },
+    "updatedAt": { "$date": "2024-03-04T00:00:00Z" }
+  },
+  {
+    "_id": { "$oid": "660000000000000000001008" },
+    "fullName": "Lê Thị H",
+    "phone": "0901234573",
+    "email": "thih@gmail.com",
+    "address": "Hà Nội",
+    "company": "FPT",
+    "groupId": { "$oid": "660000000000000000000101" },
+    "userId": { "$oid": "660000000000000000000001" },
+    "isFavorite": true,
+    "interactions": [],
+    "createdAt": { "$date": "2024-03-03T00:00:00Z" },
+    "updatedAt": { "$date": "2024-03-06T00:00:00Z" }
+  }
+]

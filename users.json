@@ -1,0 +1,26 @@
+[
+  {
+    "_id": { "$oid": "660000000000000000000001" },
+    "username": "userA",
+    "email": "userA@gmail.com",
+    "password": "123456",
+    "createdAt": { "$date": "2024-01-01T00:00:00Z" },
+    "updatedAt": { "$date": "2024-01-01T00:00:00Z" }
+  },
+  {
+    "_id": { "$oid": "660000000000000000000002" },
+    "username": "userB",
+    "email": "userB@gmail.com",
+    "password": "123456",
+    "createdAt": { "$date": "2024-01-02T00:00:00Z" },
+    "updatedAt": { "$date": "2024-01-02T00:00:00Z" }
+  },
+  {
+    "_id": { "$oid": "660000000000000000000003" },
+    "username": "userC",
+    "email": "userC@gmail.com",
+    "password": "123456",
+    "createdAt": { "$date": "2024-01-03T00:00:00Z" },
+    "updatedAt": { "$date": "2024-01-03T00:00:00Z" }
+  }
+]
