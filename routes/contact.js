@@ -1,5 +1,6 @@
 import express from "express";
 import {createContact, getContacts, updateContact, deleteContact} from "../controllers/contact.js";
+import { verifyToken } from "../middleware/verifyToken.js";
 
 const router = express.Router();
 
@@ -48,7 +49,7 @@ const router = express.Router();
  *       200:
  *         description: Created
  */
-router.post("/", createContact);
+router.post("/", verifyToken, createContact);
 
 /**
  * @swagger
@@ -70,7 +71,7 @@ router.post("/", createContact);
  *       200:
  *         description: OK
  */
-router.get("/", getContacts);
+router.get("/", verifyToken, getContacts);
 
 /**
  * @swagger
@@ -86,7 +87,7 @@ router.get("/", getContacts);
  *       200:
  *         description: Updated
  */
-router.put("/:id", updateContact);
+router.put("/:id", verifyToken,updateContact);
 
 /**
  * @swagger
@@ -102,6 +103,6 @@ router.put("/:id", updateContact);
  *       200:
  *         description: Deleted
  */
-router.delete("/:id", deleteContact);
+router.delete("/:id", verifyToken,deleteContact);
 
 export default router;
