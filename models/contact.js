@@ -12,6 +12,11 @@ const contactSchema = new mongoose.Schema({
 
   isFavorite: Boolean,
 
+  isDeleted: {
+    type: Boolean,
+    default: false
+  },
+
   interactions: [
     {
       type: { type: String },
